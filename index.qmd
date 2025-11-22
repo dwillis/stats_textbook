@@ -1,0 +1,21 @@
+# Preface {.unnumbered}
+
+Welcome to this statistics textbook. This book provides a comprehensive introduction to statistical concepts and methods.
+
+## About This Book
+
+This textbook covers fundamental statistical concepts, including:
+
+- Descriptive statistics
+- Probability theory
+- Inferential statistics
+- Hypothesis testing
+- Regression analysis
+
+## How to Use This Book
+
+Each chapter includes examples, exercises, and practical applications to help you master statistical concepts.
+
+## Prerequisites
+
+Basic mathematics knowledge is recommended but not required. We will introduce concepts progressively from the fundamentals.

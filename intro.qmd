@@ -1,0 +1,38 @@
+# Introduction
+
+## What is Statistics?
+
+Statistics is the science of collecting, analyzing, interpreting, and presenting data. It provides us with tools to make informed decisions in the face of uncertainty.
+
+## Why Study Statistics?
+
+Statistical thinking is essential in many fields:
+
+- **Science**: Designing experiments and testing hypotheses
+- **Business**: Making data-driven decisions
+- **Healthcare**: Evaluating treatments and outcomes
+- **Social Sciences**: Understanding human behavior and social patterns
+
+## Types of Statistics
+
+### Descriptive Statistics
+
+Descriptive statistics summarize and describe the main features of a dataset. Common measures include:
+
+- Mean (average)
+- Median (middle value)
+- Standard deviation (spread)
+- Percentiles
+
+### Inferential Statistics
+
+Inferential statistics allow us to make predictions or inferences about a population based on a sample. This includes:
+
+- Confidence intervals
+- Hypothesis testing
+- Regression analysis
+- ANOVA (Analysis of Variance)
+
+## Getting Started
+
+In the following chapters, we will explore these concepts in detail with practical examples and exercises.
